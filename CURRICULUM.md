@@ -451,7 +451,7 @@ All datasets below are free (UCI, Kaggle, Hugging Face, torchvision). Download t
 | Dataset | Source | Used in weeks |
 | --- | --- | --- |
 | Combined Cycle Power Plant (CCPP) | UCI | 1–4, 6, 9, 12, 25 |
-| Your anonymised plant/sensor data | Linde work data (with approval) | 1, 10, 14, 15, 25 |
+| Your own anonymised sensor data | Work data, only with approval and never committed here | 1, 10, 14, 15, 25 |
 | Titanic | Kaggle | 1, 2 |
 | Breast Cancer Wisconsin | UCI / sklearn | 1, 4, 8 |
 | MNIST, Fashion-MNIST | torchvision | 3, 5, 7, 9, 12, 15 |
