@@ -1,0 +1,26 @@
+# Phase 1–2
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+matplotlib
+seaborn
+jupyterlab
+ipykernel
+ucimlrepo
+# Phase 2 extras
+lightgbm
+xgboost
+catboost
+shap
+optuna
+mlxtend
+umap-learn
+imbalanced-learn
+mlflow
+# Phase 3+ (install when you reach week 12; pick the CUDA build if you have a GPU)
+torch
+torchvision
+gymnasium
+stable-baselines3
