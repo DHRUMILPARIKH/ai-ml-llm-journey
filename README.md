@@ -3,8 +3,8 @@
 A self-directed, postgraduate-level programme, benchmarked against the **BITS Pilani WILP PG in AI & ML** and the **IIT Delhi PGC in ML & DL** syllabi. It runs from the maths of learning to production LLM systems, agents and MCP.
 
 - **Runs:** Mon 30 Nov 2026 → Sun 30 May 2027 (26 weeks, about 11 h/week), then a 4–6 week capstone
-- **Brochure:** [Programme brochure](https://claude.ai/artifact/8uWrNzLbARX5JALk3ujfLH)
-- **Full curriculum:** [CURRICULUM.md](CURRICULUM.md) (snapshot) · [live doc](https://claude.ai/artifact/NUzCURoLQH4Q9ExEYFBtra) (source of truth)
+- **Brochure:** [brochure/brochure.pdf](brochure/brochure.pdf) (2 pages, A4) · [HTML source](brochure/brochure.html)
+- **Full curriculum:** [CURRICULUM.md](CURRICULUM.md), day by day
 - **Daily brief:** emailed at 6:07 AM IST; the same run commits that day's folder here
 
 ## How each day works
@@ -30,6 +30,7 @@ weekNN-<slug>/
   day6-sat-<slug>/   lab.md + lab.ipynb
   day7-sun-review/   weekly-pretest.md for next week
 QUOTES.md            one quote per day
+brochure/            programme brochure (PDF + HTML)
 CURRICULUM.md        full 26-week plan
 ```
 

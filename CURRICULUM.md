@@ -1,6 +1,6 @@
 # AI/ML → LLM Engineering: 26-Week Daily Curriculum
 
-Created 27 Nov 2026 · Dhrumil Parikh · Live version: [Claude Docs](https://claude.ai/artifact/NUzCURoLQH4Q9ExEYFBtra)
+Created 27 Nov 2026 · Dhrumil Parikh
 
 ## How this plan works
 
@@ -36,11 +36,11 @@ It's 26 weeks at about 11 hours a week: Maths first (weeks 1–5), then classica
 
 Every topic starts with a test of what you already know. That way the time goes to your gaps, not to things you've already mastered. The same questions come back after the topic, and the difference between the two scores shows what you actually learned.
 
-| Level | When | Format | Time | How to get it |
+| Level | When | Format | Time | Where to find it |
 | --- | --- | --- | --- | --- |
-| Phase diagnostic | Monday before a phase starts (Wk 1, 6, 12, 17, 18, 25) | 20 questions: 10 concept, 5 derive on paper, 5 write or read code | 45 min | Ask Claude: "pre-test Phase N" |
-| Weekly pre-test | Sunday before the week | 10 questions, 2 per weekday topic | 15 min | Ask Claude: "pre-test Week N" |
-| Daily warm-up | First 10 min of each session | 3 questions: 1 concept, 1 calculation, 1 predict-the-output | 10 min | Ask Claude: "warm-up Week N Day" |
+| Phase diagnostic | Monday before a phase starts (Wk 1, 6, 12, 17, 18, 25) | 20 questions: 10 concept, 5 derive on paper, 5 write or read code | 45 min | Monday brief of the phase's first week |
+| Weekly pre-test | Sunday before the week | 10 questions, 2 per weekday topic | 15 min | `weekly-pretest.md` in the previous week's Sunday folder |
+| Daily warm-up | First 10 min of each session | 3 questions: 1 concept, 1 calculation, 1 predict-the-output | 10 min | `pretest.md` in the day's folder |
 
 **What the score decides:**
 
@@ -65,7 +65,7 @@ A fast-tracked topic still needs its hands-on task and its Saturday lab. Knowing
 
 ## Roadmap at a glance
 
-See the roadmap table in [README.md](README.md#26-week-index) or the live doc.
+See the 26-week index in [README.md](README.md#26-week-index).
 
 You only move to the next phase after passing its checkpoint. Phase 1 is the Maths recap you asked to do first, and every later phase reuses its notebooks.
 
