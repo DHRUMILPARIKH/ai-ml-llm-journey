@@ -6,3 +6,4 @@ One per day, added by the morning brief. No repeats.
 | --- | --- | --- | --- |
 | 30 Nov 2026 | Week 1 · Mon | What I cannot create, I do not understand. | Richard Feynman |
 | 01 Dec 2026 | Week 1 · Tue | The theory of probabilities is at bottom nothing but common sense reduced to calculus. | Pierre-Simon Laplace |
+| 02 Dec 2026 | Week 1 · Wed | But to us, probability is the very guide of life. | Joseph Butler |
