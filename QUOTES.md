@@ -8,3 +8,4 @@ One per day, added by the morning brief. No repeats.
 | 01 Dec 2026 | Week 1 · Tue | The theory of probabilities is at bottom nothing but common sense reduced to calculus. | Pierre-Simon Laplace |
 | 02 Dec 2026 | Week 1 · Wed | But to us, probability is the very guide of life. | Joseph Butler |
 | 03 Dec 2026 | Week 1 · Thu | All knowledge is, in final analysis, history. All sciences are, in the abstract, mathematics. All judgements are, in their rationale, statistics. | C. R. Rao |
+| 04 Dec 2026 | Week 1 · Fri | Extraordinary claims require extraordinary evidence. | Carl Sagan |
