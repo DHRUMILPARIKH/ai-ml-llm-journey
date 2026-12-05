@@ -48,11 +48,11 @@ jupyter lab
 
 Tick a week when its Saturday lab README is committed.
 
-**Days committed:** Week 1 · [x] Mon · [x] Tue · [x] Wed · [x] Thu · [x] Fri · [ ] Sat · [ ] Sun
+**Days committed:** Week 1 · [x] Mon · [x] Tue · [x] Wed · [x] Thu · [x] Fri · [x] Sat · [ ] Sun
 
 | Done | Wk | Dates | Phase | Topic | Gate |
 | --- | --- | --- | --- | --- | --- |
-| [ ] | 1 | 30 Nov – 06 Dec 2026 | 1 · Maths | Tooling and probability |  |
+| [x] | 1 | 30 Nov – 06 Dec 2026 | 1 · Maths | Tooling and probability |  |
 | [ ] | 2 | 07 Dec – 13 Dec 2026 | 1 · Maths | Statistics and information theory |  |
 | [ ] | 3 | 14 Dec – 20 Dec 2026 | 1 · Maths | Linear algebra |  |
 | [ ] | 4 | 21 Dec – 27 Dec 2026 | 1 · Maths | Calculus and optimisation |  |
