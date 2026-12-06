@@ -48,7 +48,7 @@ jupyter lab
 
 Tick a week when its Saturday lab README is committed.
 
-**Days committed:** Week 1 · [x] Mon · [x] Tue · [x] Wed · [x] Thu · [x] Fri · [x] Sat · [ ] Sun
+**Days committed:** Week 1 · [x] Mon · [x] Tue · [x] Wed · [x] Thu · [x] Fri · [x] Sat · [x] Sun
 
 | Done | Wk | Dates | Phase | Topic | Gate |
 | --- | --- | --- | --- | --- | --- |

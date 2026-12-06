@@ -10,3 +10,4 @@ One per day, added by the morning brief. No repeats.
 | 03 Dec 2026 | Week 1 · Thu | All knowledge is, in final analysis, history. All sciences are, in the abstract, mathematics. All judgements are, in their rationale, statistics. | C. R. Rao |
 | 04 Dec 2026 | Week 1 · Fri | Extraordinary claims require extraordinary evidence. | Carl Sagan |
 | 05 Dec 2026 | Week 1 · Sat | Essentially, all models are wrong, but some are useful. | George E. P. Box |
+| 06 Dec 2026 | Week 1 · Sun | If I have seen further it is by standing on the shoulders of giants. | Isaac Newton |
