@@ -11,3 +11,4 @@ One per day, added by the morning brief. No repeats.
 | 04 Dec 2026 | Week 1 · Fri | Extraordinary claims require extraordinary evidence. | Carl Sagan |
 | 05 Dec 2026 | Week 1 · Sat | Essentially, all models are wrong, but some are useful. | George E. P. Box |
 | 06 Dec 2026 | Week 1 · Sun | If I have seen further it is by standing on the shoulders of giants. | Isaac Newton |
+| 07 Dec 2026 | Week 2 · Mon | The greatest value of a picture is when it forces us to notice what we never expected to see. | John W. Tukey |
