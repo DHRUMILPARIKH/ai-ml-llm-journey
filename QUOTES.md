@@ -14,3 +14,4 @@ One per day, added by the morning brief. No repeats.
 | 07 Dec 2026 | Week 2 · Mon | The greatest value of a picture is when it forces us to notice what we never expected to see. | John W. Tukey |
 | 08 Dec 2026 | Week 2 · Tue | It is a capital mistake to theorize before one has data. | Arthur Conan Doyle (Sherlock Holmes, *A Scandal in Bohemia*) |
 | 09 Dec 2026 | Week 2 · Wed | To consult the statistician after an experiment is finished is often merely to ask him to conduct a post mortem examination. He can perhaps say what the experiment died of. | Ronald A. Fisher (Presidential Address, First Indian Statistical Congress, 1938) |
+| 10 Dec 2026 | Week 2 · Thu | I know of scarcely anything so apt to impress the imagination as the wonderful form of cosmic order expressed by the "Law of Frequency of Error." | Francis Galton (*Natural Inheritance*, 1889) |
