@@ -170,5 +170,5 @@ The last form explains it: if X and Y are independent, p(x, y) = p(x) p(y) (Week
 
 - Bishop, *Pattern Recognition and Machine Learning*, §1.6 (free PDF on the author's Microsoft Research page).
 - Cover & Thomas, *Elements of Information Theory*, Ch 2.
-- Claude Shannon, "A Mathematical Theory of Communication" (1948), Part I.
+- C. E. Shannon, "A Mathematical Theory of Communication" (1948), Part I.
 - scikit-learn user guide: "Mutual information" under feature selection.
