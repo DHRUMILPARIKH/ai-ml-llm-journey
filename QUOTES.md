@@ -18,3 +18,4 @@ One per day, added by the morning brief. No repeats.
 | 11 Dec 2026 | Week 2 · Fri | The fundamental problem of communication is that of reproducing at one point either exactly or approximately a message selected at another point. | C. E. Shannon (*A Mathematical Theory of Communication*, 1948) |
 | 12 Dec 2026 | Week 2 · Sat | Far better an approximate answer to the right question, which is often vague, than an exact answer to the wrong question, which can always be made precise. | John W. Tukey (*The Future of Data Analysis*, 1962) |
 | 13 Dec 2026 | Week 2 · Sun | When you can measure what you are speaking about, and express it in numbers, you know something about it. | William Thomson, Lord Kelvin (lecture "Electrical Units of Measurement", 1883) |
+| 14 Dec 2026 | Week 3 · Mon | Mathematics is the art of giving the same name to different things. | Henri Poincaré (*Science and Method*, 1908) |
