@@ -20,3 +20,4 @@ One per day, added by the morning brief. No repeats.
 | 13 Dec 2026 | Week 2 · Sun | When you can measure what you are speaking about, and express it in numbers, you know something about it. | William Thomson, Lord Kelvin (lecture "Electrical Units of Measurement", 1883) |
 | 14 Dec 2026 | Week 3 · Mon | Mathematics is the art of giving the same name to different things. | Henri Poincaré (*Science and Method*, 1908) |
 | 15 Dec 2026 | Week 3 · Tue | There is no royal road to geometry. | Euclid, as reported by Proclus (*Commentary on Euclid's Elements*, 5th century AD) |
+| 16 Dec 2026 | Week 3 · Wed | The purpose of computing is insight, not numbers. | Richard W. Hamming (*Numerical Methods for Scientists and Engineers*, 1962) |
