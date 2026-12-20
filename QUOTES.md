@@ -24,3 +24,4 @@ One per day, added by the morning brief. No repeats.
 | 17 Dec 2026 | Week 3 · Thu | Perfection is achieved, not when there is nothing more to add, but when there is nothing left to take away. | Antoine de Saint-Exupéry (*Wind, Sand and Stars*, 1939) |
 | 18 Dec 2026 | Week 3 · Fri | Pure mathematics is, in its way, the poetry of logical ideas. | Albert Einstein (letter to *The New York Times* on Emmy Noether, 1935) |
 | 19 Dec 2026 | Week 3 · Sat | Mathematics is the queen of the sciences. | Carl Friedrich Gauss (as reported by W. Sartorius von Waltershausen, *Gauss zum Gedächtniss*, 1856) |
+| 20 Dec 2026 | Week 3 · Sun | The essence of mathematics lies in its freedom. | Georg Cantor (*Grundlagen einer allgemeinen Mannigfaltigkeitslehre*, 1883) |
