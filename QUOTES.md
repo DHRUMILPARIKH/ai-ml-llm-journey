@@ -25,3 +25,4 @@ One per day, added by the morning brief. No repeats.
 | 18 Dec 2026 | Week 3 · Fri | Pure mathematics is, in its way, the poetry of logical ideas. | Albert Einstein (letter to *The New York Times* on Emmy Noether, 1935) |
 | 19 Dec 2026 | Week 3 · Sat | Mathematics is the queen of the sciences. | Carl Friedrich Gauss (as reported by W. Sartorius von Waltershausen, *Gauss zum Gedächtniss*, 1856) |
 | 20 Dec 2026 | Week 3 · Sun | The essence of mathematics lies in its freedom. | Georg Cantor (*Grundlagen einer allgemeinen Mannigfaltigkeitslehre*, 1883) |
+| 21 Dec 2026 | Week 4 · Mon | The calculus was the first achievement of modern mathematics, and it is difficult to overestimate its importance. | John von Neumann ("The Mathematician", 1947) |
