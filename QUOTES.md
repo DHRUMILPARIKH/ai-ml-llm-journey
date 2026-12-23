@@ -27,3 +27,4 @@ One per day, added by the morning brief. No repeats.
 | 20 Dec 2026 | Week 3 · Sun | The essence of mathematics lies in its freedom. | Georg Cantor (*Grundlagen einer allgemeinen Mannigfaltigkeitslehre*, 1883) |
 | 21 Dec 2026 | Week 4 · Mon | The calculus was the first achievement of modern mathematics, and it is difficult to overestimate its importance. | John von Neumann ("The Mathematician", 1947) |
 | 22 Dec 2026 | Week 4 · Tue | Nature is pleased with simplicity. | Isaac Newton (*Principia*, Book III, Rule I; Motte translation, 1729) |
+| 23 Dec 2026 | Week 4 · Wed | Arise, awake, and stop not till the goal is reached. | Swami Vivekananda (after the *Katha Upanishad*, 1.3.14) |
