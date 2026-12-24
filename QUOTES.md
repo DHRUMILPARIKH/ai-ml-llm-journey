@@ -28,3 +28,4 @@ One per day, added by the morning brief. No repeats.
 | 21 Dec 2026 | Week 4 · Mon | The calculus was the first achievement of modern mathematics, and it is difficult to overestimate its importance. | John von Neumann ("The Mathematician", 1947) |
 | 22 Dec 2026 | Week 4 · Tue | Nature is pleased with simplicity. | Isaac Newton (*Principia*, Book III, Rule I; Motte translation, 1729) |
 | 23 Dec 2026 | Week 4 · Wed | Arise, awake, and stop not till the goal is reached. | Swami Vivekananda (after the *Katha Upanishad*, 1.3.14) |
+| 24 Dec 2026 | Week 4 · Thu | Nothing at all takes place in the universe in which some rule of maximum or minimum does not appear. | Leonhard Euler (*Methodus inveniendi lineas curvas*, 1744; translated from the Latin) |
