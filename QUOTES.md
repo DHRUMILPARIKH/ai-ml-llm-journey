@@ -30,3 +30,4 @@ One per day, added by the morning brief. No repeats.
 | 23 Dec 2026 | Week 4 · Wed | Arise, awake, and stop not till the goal is reached. | Swami Vivekananda (after the *Katha Upanishad*, 1.3.14) |
 | 24 Dec 2026 | Week 4 · Thu | Nothing at all takes place in the universe in which some rule of maximum or minimum does not appear. | Leonhard Euler (*Methodus inveniendi lineas curvas*, 1744; translated from the Latin) |
 | 25 Dec 2026 | Week 4 · Fri | Premature optimization is the root of all evil. | Donald E. Knuth ("Structured Programming with go to Statements", *Computing Surveys*, 1974) |
+| 26 Dec 2026 | Week 4 · Sat | A journey of a thousand miles begins with a single step. | Laozi (*Tao Te Ching*, ch. 64; common English rendering) |
